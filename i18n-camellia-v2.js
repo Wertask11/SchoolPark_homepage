@@ -1,7 +1,7 @@
 /* Camellia 紹介ページ（2026年11月 全面改修）の辞書。i18n.js・i18n-camellia.js のあとに読み込む。
    ブランド方針：「知る」だけで終わらない。知る → 選ぶ → 行動する。
    状態の書き方（本番の Camellia で確かめたもの。2026-11-05）：
-   - Place …… 掲載イメージのデモ。実在店舗の掲載・予約は未開始。
+   - Place …… 2026-12-02追記：公開情報による紹介を公開中。みや美は店頭資料設置済み・正式掲載準備中。予約は外部案内。
    - パートナー共有 …… プレビューのみ。送信はできない。
    - Camellia Plus …… 月額500円・提供準備中。申し込み・支払いはできない。
    - Circle …… 公開中。参加・投稿は Camellia ID でのログインが必要。
@@ -61,8 +61,8 @@ registerChesI18n({
     "cam.v2.scene4.feel": "「自分をいたわりたい」",
     "cam.v2.scene4.place": "美容室・リラクゼーション",
     "cam.v2.scene.note": "画像はイメージです。実在の店舗・施設ではありません。",
-    "cam.v2.place.badge": "いまはデモ（掲載イメージ）",
-    "cam.v2.place.status": "現在のPlaceは、掲載イメージのデモで体験できます。実在店舗の掲載・予約はまだ始まっていません。福岡で先行掲載店舗を募集しています。",
+    "cam.v2.place.badge": "公開情報から場所を紹介しています",
+    "cam.v2.place.status": "Placeでは、公式情報をもとにした場所の紹介を公開しています。店舗の了承を得た正式掲載も準備中です。予約・営業情報は、各店舗の公式案内をご確認ください。",
     "cam.v2.place.privacy": "位置情報の許可は必要ありません。お店へ、あなたのCheckや気持ちが送られることはありません。",
     "cam.v2.place.cta": "Placeを見てみる",
     "cam.v2.place.shop": "店舗さま向け：先行掲載のご案内 →",
@@ -106,7 +106,7 @@ registerChesI18n({
     "cam.v2.circle.badge": "公開中",
     "cam.v2.circle.note": "参加・投稿にはCamellia IDでのログインが必要です。Checkや会話の内容が自動で共有されることはありません。通報・ブロックができます。",
     "cam.v2.faq.place.q": "Placeのお店は予約できますか？",
-    "cam.v2.faq.place.a": "いまのPlaceは掲載イメージのデモです。実在店舗の掲載・予約はまだ始まっていません。",
+    "cam.v2.faq.place.a": "公開している場所の紹介から、公式サイトなどの外部情報を確認できます。Camellia内で予約を受け付けるものではありません。cafe studio みや美の正式掲載は、写真の利用許可と掲載内容等の確認後に公開予定です。",
     "cam.v2.faq.plus.q": "Camellia Plusは申し込めますか？",
     "cam.v2.faq.plus.a": "Camellia Plusは月額500円で提供準備中です。いまは申し込み・支払いはできません。Freeの機能はそのまま使えます。",
     "cam.v2.faq.share.q": "パートナー共有で、相手に何が届きますか？",
@@ -167,8 +167,8 @@ registerChesI18n({
     "cam.v2.scene4.feel": "“I want to take care of myself”",
     "cam.v2.scene4.place": "Hair salons & relaxation",
     "cam.v2.scene.note": "Images are illustrations, not real shops or facilities.",
-    "cam.v2.place.badge": "Demo for now (sample listings)",
-    "cam.v2.place.status": "Place can currently be tried as a demo with sample listings. Real-store listings and booking have not started yet. We are recruiting early partner shops in Fukuoka.",
+    "cam.v2.place.badge": "Places introduced from public information",
+    "cam.v2.place.status": "Place offers introductions based on official public information. Permission-based store listings are also being prepared. Check each venue’s official information for reservations and opening hours.",
     "cam.v2.place.privacy": "No location permission is needed. Your Check and feelings are never sent to shops.",
     "cam.v2.place.cta": "See Place",
     "cam.v2.place.shop": "For shops: early listing information →",
@@ -212,7 +212,7 @@ registerChesI18n({
     "cam.v2.circle.badge": "Available",
     "cam.v2.circle.note": "Joining and posting require signing in with a Camellia ID. Your Check and conversations are never shared automatically. You can report and block.",
     "cam.v2.faq.place.q": "Can I book the shops in Place?",
-    "cam.v2.faq.place.a": "Place is currently a demo with sample listings. Real-store listings and booking have not started yet.",
+    "cam.v2.faq.place.a": "Published place introductions link to official external information. Camellia does not take reservations. The formal listing for cafe studio みや美 is being prepared pending photo-use permission and final content checks.",
     "cam.v2.faq.plus.q": "Can I sign up for Camellia Plus?",
     "cam.v2.faq.plus.a": "Camellia Plus is being prepared at ¥500 per month. Sign-up and payment are not available yet. Free features remain available.",
     "cam.v2.faq.share.q": "What does my partner receive with partner sharing?",
@@ -287,8 +287,8 @@ registerChesI18n({
     "cam.v2.scene4.feel": "「想好好犒劳自己」",
     "cam.v2.scene4.place": "美发沙龙・放松",
     "cam.v2.scene.note": "图片仅为示意，并非真实的店铺或设施。",
-    "cam.v2.place.badge": "目前为演示（展示示例）",
-    "cam.v2.place.status": "目前可以通过展示示例的演示体验 Place。真实店铺的展示与预约尚未开始。我们正在福冈招募首批合作店铺。",
+    "cam.v2.place.badge": "根据公开信息介绍地点",
+    "cam.v2.place.status": "Place 已公开基于官方信息的地点介绍。获得店铺同意的正式刊登也在准备中。预约方式和营业信息请确认各店铺的官方说明。",
     "cam.v2.place.privacy": "无需位置权限。你的 Check 和心情不会被发送给店铺。",
     "cam.v2.place.cta": "看看 Place",
     "cam.v2.place.shop": "致店铺：首批展示说明 →",
@@ -332,7 +332,7 @@ registerChesI18n({
     "cam.v2.circle.badge": "已开放",
     "cam.v2.circle.note": "加入和发帖需要使用 Camellia ID 登录。Check 和对话内容不会被自动分享。可以举报和屏蔽。",
     "cam.v2.faq.place.q": "可以预约 Place 中的店铺吗？",
-    "cam.v2.faq.place.a": "目前的 Place 是展示示例的演示。真实店铺的展示与预约尚未开始。",
+    "cam.v2.faq.place.a": "可从已公开的地点介绍查看官方网站等外部信息。Camellia 不直接受理预约。cafe studio みや美 的正式刊登将在确认照片使用许可及最终内容等之后公开。",
     "cam.v2.faq.plus.q": "可以申请 Camellia Plus 吗？",
     "cam.v2.faq.plus.a": "Camellia Plus 以每月500日元的价格准备中。目前无法申请和付款。Free 的功能可以照常使用。",
     "cam.v2.faq.share.q": "伴侣分享会让对方收到什么？",
@@ -407,8 +407,8 @@ registerChesI18n({
     "cam.v2.scene4.feel": "'나를 아껴 주고 싶어'",
     "cam.v2.scene4.place": "미용실·릴랙세이션",
     "cam.v2.scene.note": "이미지는 예시이며, 실제 매장·시설이 아닙니다.",
-    "cam.v2.place.badge": "현재는 데모(게재 예시)",
-    "cam.v2.place.status": "현재 Place는 게재 예시 데모로 체험할 수 있습니다. 실제 매장 게재·예약은 아직 시작하지 않았습니다. 후쿠오카에서 선행 게재 매장을 모집하고 있습니다.",
+    "cam.v2.place.badge": "공개 정보를 바탕으로 장소를 소개합니다",
+    "cam.v2.place.status": "Place에서는 공식 정보를 바탕으로 한 장소 소개를 공개하고 있습니다. 매장의 동의를 받은 정식 게재도 준비 중입니다. 예약 및 영업 정보는 각 매장의 공식 안내를 확인해 주세요.",
     "cam.v2.place.privacy": "위치 정보 권한은 필요 없습니다. 당신의 Check나 마음이 가게로 전송되는 일은 없습니다.",
     "cam.v2.place.cta": "Place 보기",
     "cam.v2.place.shop": "매장 관계자분께: 선행 게재 안내 →",
@@ -452,7 +452,7 @@ registerChesI18n({
     "cam.v2.circle.badge": "공개 중",
     "cam.v2.circle.note": "참여·게시에는 Camellia ID 로그인이 필요합니다. Check나 대화 내용이 자동으로 공유되는 일은 없습니다. 신고·차단할 수 있습니다.",
     "cam.v2.faq.place.q": "Place의 가게를 예약할 수 있나요?",
-    "cam.v2.faq.place.a": "현재 Place는 게재 예시 데모입니다. 실제 매장 게재·예약은 아직 시작하지 않았습니다.",
+    "cam.v2.faq.place.a": "공개된 장소 소개에서 공식 사이트 등 외부 정보를 확인할 수 있습니다. Camellia가 직접 예약을 받지는 않습니다. cafe studio みや美의 정식 게재는 사진 사용 허가와 최종 내용 등을 확인한 뒤 공개할 예정입니다.",
     "cam.v2.faq.plus.q": "Camellia Plus를 신청할 수 있나요?",
     "cam.v2.faq.plus.a": "Camellia Plus는 월 500엔으로 제공 준비 중입니다. 지금은 신청·결제를 할 수 없습니다. Free 기능은 그대로 이용할 수 있습니다.",
     "cam.v2.faq.share.q": "파트너 공유로 상대에게 무엇이 전달되나요?",
@@ -472,5 +472,49 @@ registerChesI18n({
     "cam.lp.039": "개인정보처리방침",
     "cam.lp.040": "문의",
     "cam.lp.041": "합동회사형 DAO SchoolPark / CHES / Camellia"
+  }
+});
+
+/* MIYABI-CASE-20261202: store photo and publication permissions remain separate. */
+registerChesI18n({
+  "ja": {
+    "cam.v2.case.eyebrow": "地域での取り組み",
+    "cam.v2.case.title": "cafe studio みや美（福岡・姪浜）",
+    "cam.v2.case.body": "店頭でCamelliaの紹介資料を設置いただきました。Camellia Placeへの掲載についても、店舗オーナーから了承をいただいています。",
+    "cam.v2.case.display": "紹介資料：店頭設置済み",
+    "cam.v2.case.listing": "Place正式掲載：準備中",
+    "cam.v2.case.notice": "店舗ページは、写真の利用許可・掲載内容・料金等の確認後に公開予定です。この実績欄に店舗写真や未確認の特典は掲載していません。",
+    "cam.v2.case.official": "お店の公式サイトを見る",
+    "cam.v2.case.date": "2026年12月時点"
+  },
+  "en": {
+    "cam.v2.case.eyebrow": "Local initiative",
+    "cam.v2.case.title": "cafe studio みや美 (Meinohama, Fukuoka)",
+    "cam.v2.case.body": "Camellia introduction materials are now displayed in the cafe. The owner has also agreed to a listing on Camellia Place.",
+    "cam.v2.case.display": "Introduction materials: displayed in store",
+    "cam.v2.case.listing": "Formal Place listing: in preparation",
+    "cam.v2.case.notice": "The store page will be published after photo-use permission, listing content, prices and other details are confirmed. This case study includes no store photos or unconfirmed offers.",
+    "cam.v2.case.official": "Visit the cafe’s official website",
+    "cam.v2.case.date": "Status as of December 2026"
+  },
+  "zh": {
+    "cam.v2.case.eyebrow": "在当地开展的行动",
+    "cam.v2.case.title": "cafe studio みや美（福冈・姪滨）",
+    "cam.v2.case.body": "店内已摆放 Camellia 的介绍资料，店主也已同意在 Camellia Place 刊登店铺信息。",
+    "cam.v2.case.display": "介绍资料：已在店内摆放",
+    "cam.v2.case.listing": "Place 正式刊登：准备中",
+    "cam.v2.case.notice": "店铺页面将在确认照片使用许可、刊登内容、价格等信息后公开。本实绩介绍不包含店铺照片或未经确认的优惠。",
+    "cam.v2.case.official": "查看店铺官方网站",
+    "cam.v2.case.date": "截至2026年12月的情况"
+  },
+  "ko": {
+    "cam.v2.case.eyebrow": "지역에서의 활동",
+    "cam.v2.case.title": "cafe studio みや美 (후쿠오카・메이노하마)",
+    "cam.v2.case.body": "매장에 Camellia 소개 자료가 비치되어 있습니다. 점주로부터 Camellia Place 게재에 대한 동의도 받았습니다.",
+    "cam.v2.case.display": "소개 자료: 매장 비치 완료",
+    "cam.v2.case.listing": "Place 정식 게재: 준비 중",
+    "cam.v2.case.notice": "매장 페이지는 사진 사용 허가, 게재 내용, 가격 등 정보를 확인한 뒤 공개할 예정입니다. 이 사례에는 매장 사진이나 확인되지 않은 혜택을 게재하지 않습니다.",
+    "cam.v2.case.official": "매장 공식 사이트 보기",
+    "cam.v2.case.date": "2026년 12월 기준"
   }
 });

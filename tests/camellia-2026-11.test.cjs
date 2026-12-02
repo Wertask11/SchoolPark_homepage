@@ -41,13 +41,17 @@ test('体験の循環：Today→Camellia→Discover→Place→My→翌日のToda
   assert.match(visible, /同じテーマや関心を持つ人と、つながる。/);
 });
 
-test('Placeは専用の大きなセクション。デモであることと、実在店舗の掲載・予約が未開始であることを書く', () => {
+test('Placeの公開情報紹介・デモ画像・正式掲載準備を区別する', () => {
   const place = html.slice(html.indexOf('<section class="place"'), html.indexOf('<!-- ⑤'));
   assert.ok(place.length > 3000, 'Placeの欄が小さい');
   for (const s of ['今日の自分に合う、', '「今日は静かに過ごしたい」', 'カフェ・本屋', 'ヨガ・ピラティス', 'ワークショップ', '美容室・リラクゼーション'])
     assert.ok(place.includes(s), s);
-  assert.match(place, /掲載イメージのデモ/);
-  assert.match(place, /実在店舗の掲載・予約はまだ始まっていません/);
+  assert.match(place, /デモ・掲載イメージ/);
+  assert.match(place, /公式情報をもとにした場所の紹介を公開/);
+  assert.match(place, /Place正式掲載：準備中/);
+  assert.match(place, /写真の利用許可・掲載内容・料金等の確認後/);
+  const caseStudy=place.slice(place.indexOf('<article class="place-case"'));
+  assert.doesNotMatch(caseStudy, /<img|<video|正式掲載済み|予約受付中/);
   assert.match(place, /実在の店舗・施設ではありません/);
   assert.doesNotMatch(visible, /提携店舗|提携済み|予約できます(?!か)/);
 });
@@ -107,7 +111,7 @@ test('構造化データ：FAQは画面と同じ文。提供中なのはFreeだ�
   assert.equal(app.offers.price, '0');
   assert.doesNotMatch(JSON.stringify(blocks[1]), /"price":\s*"?500|Camellia Plus/, 'Plusを販売中として載せている');
   for (const f of ['Today', 'Camellia', 'Discover', 'Place', 'My', 'Circle']) assert.ok(app.featureList.some((x) => x.startsWith(f)), f);
-  assert.match(app.featureList.find((x) => x.startsWith('Place')), /デモ/);
+  assert.match(app.featureList.find((x) => x.startsWith('Place')), /公開情報による紹介を公開中/);
 });
 
 test('ページで使う画像はすべてリポジトリにある', () => {
