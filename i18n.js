@@ -735,3 +735,19 @@ registerChesI18n({
     "home.plans.link": "Emu 플랜 비교하기 →"
   }
 });
+
+/* MIYABI-CASE-20261202 */
+registerChesI18n({
+  "ja": {
+    "home.camellia.miyabi": "店頭紹介の実績：cafe studio みや美に資料を設置。Place正式掲載は準備中。"
+  },
+  "en": {
+    "home.camellia.miyabi": "In-store introduction: materials displayed at cafe studio みや美. Formal Place listing in preparation."
+  },
+  "zh": {
+    "home.camellia.miyabi": "店内介绍实绩：cafe studio みや美 已摆放资料，Place 正式刊登准备中。"
+  },
+  "ko": {
+    "home.camellia.miyabi": "매장 소개 실적: cafe studio みや美에 자료 비치. Place 정식 게재는 준비 중입니다."
+  }
+});

@@ -167,6 +167,12 @@ summary::-webkit-details-marker{display:none}
 .place-cta .btn{width:100%;max-width:360px}
 .place-shop{font-size:14px;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
 
+
+/* 店頭紹介の実績。店舗写真・提携表示を伴わない。 */
+.place-case{margin-top:32px;padding:clamp(22px,4vw,40px);background:#fff;border:1px solid var(--pink);border-radius:24px;scroll-margin-top:90px}
+.place-case h3{font-family:var(--serif);font-size:clamp(21px,4.6vw,28px);line-height:1.6;margin:10px 0 14px;overflow-wrap:anywhere}
+.place-case p{margin-top:12px}.case-status{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.case-status li{padding:6px 12px;background:var(--blush);border-radius:12px;font-size:14px;font-weight:700}.case-note,.case-date{font-size:14px;color:var(--muted)}.place-case a{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;text-underline-offset:4px}.place-case a:focus-visible{outline:3px solid var(--bordeaux);outline-offset:4px}
+
 /* ⑤ パートナー共有 */
 .share{background:var(--blush)}
 .share-grid{display:grid;gap:32px;align-items:center}
@@ -255,7 +261,7 @@ footer .org{font-family:var(--latin);font-size:14px;letter-spacing:.08em;color:v
    "name": "Placeのお店は予約できますか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "いまのPlaceは掲載イメージのデモです。実在店舗の掲載・予約はまだ始まっていません。"
+    "text": "公開している場所の紹介から、公式サイトなどの外部情報を確認できます。Camellia内で予約を受け付けるものではありません。cafe studio みや美の正式掲載は、写真の利用許可と掲載内容等の確認後に公開予定です。"
    }
   },
   {
@@ -313,7 +319,7 @@ footer .org{font-family:var(--latin);font-size:14px;letter-spacing:.08em;color:v
     "Today / Check：今日の気分や状態をCheckし、自分を知る",
     "Camellia：話しながら、今の気持ちや考えを整理する",
     "Discover：今日の自分に合った「したいこと」を探す",
-    "Place：今日の希望から、現実のお店や体験につながる選択肢を見つける（現在は掲載イメージのデモ。実在店舗の掲載・予約は未開始）",
+    "Place：今日の希望から、現実の場所を見つける。公開情報による紹介を公開中。店舗の了承を得た正式掲載は個別に準備・審査し、予約は外部の公式案内で確認する",
     "My：選んだことや行動したことを振り返る",
     "Circle：同じテーマや関心を持つ人とつながる（参加・投稿はCamellia IDでのログインが必要）"
    ],
@@ -446,8 +452,8 @@ footer .org{font-family:var(--latin);font-size:14px;letter-spacing:.08em;color:v
   <p class="scene-note" data-i18n="cam.v2.scene.note">画像はイメージです。実在の店舗・施設ではありません。</p>
   <div class="place-now">
    <div>
-    <span class="badge badge-demo"><svg class="flower" aria-hidden="true"><use href="#camellia"/></svg><span data-i18n="cam.v2.place.badge">いまはデモ（掲載イメージ）</span></span>
-    <p class="place-status" data-i18n="cam.v2.place.status">現在のPlaceは、掲載イメージのデモで体験できます。実在店舗の掲載・予約はまだ始まっていません。福岡で先行掲載店舗を募集しています。</p>
+    <span class="badge badge-demo"><svg class="flower" aria-hidden="true"><use href="#camellia"/></svg><span data-i18n="cam.v2.place.badge">公開情報から場所を紹介しています</span></span>
+    <p class="place-status" data-i18n="cam.v2.place.status">Placeでは、公式情報をもとにした場所の紹介を公開しています。店舗の了承を得た正式掲載も準備中です。予約・営業情報は、各店舗の公式案内をご確認ください。</p>
     <p class="place-privacy" data-i18n="cam.v2.place.privacy">位置情報の許可は必要ありません。お店へ、あなたのCheckや気持ちが送られることはありません。</p>
     <div class="place-cta">
      <a class="btn btn-main" data-i18n="cam.v2.place.cta" href="https://camellia-beta.vercel.app/?open=place" rel="noopener" target="_blank">Placeを見てみる</a>
@@ -459,6 +465,16 @@ footer .org{font-family:var(--latin);font-size:14px;letter-spacing:.08em;color:v
     <figcaption class="shot-note center" data-i18n="cam.v2.place.shot">Placeの実画面（デモ・掲載イメージ）</figcaption>
    </figure>
   </div>
+  <article class="place-case" id="local-results" aria-labelledby="miyabi-case-title">
+   <span class="eyebrow" data-i18n="cam.v2.case.eyebrow">地域での取り組み</span>
+   <h3 id="miyabi-case-title" data-i18n="cam.v2.case.title">cafe studio みや美（福岡・姪浜）</h3>
+   <p data-i18n="cam.v2.case.body">店頭でCamelliaの紹介資料を設置いただきました。Camellia Placeへの掲載についても、店舗オーナーから了承をいただいています。</p>
+   <ul class="case-status"><li data-i18n="cam.v2.case.display">紹介資料：店頭設置済み</li><li data-i18n="cam.v2.case.listing">Place正式掲載：準備中</li></ul>
+   <p class="case-note" data-i18n="cam.v2.case.notice">店舗ページは、写真の利用許可・掲載内容・料金等の確認後に公開予定です。この実績欄に店舗写真や未確認の特典は掲載していません。</p>
+   <a href="https://cafestudio-miyabi.amebaownd.com/" target="_blank" rel="noopener noreferrer" data-i18n="cam.v2.case.official">お店の公式サイトを見る</a>
+   <p class="case-date" data-i18n="cam.v2.case.date">2026年12月時点</p>
+  </article>
+
  </div>
 </section>
 
@@ -584,7 +600,7 @@ footer .org{font-family:var(--latin);font-size:14px;letter-spacing:.08em;color:v
   <h2 id="faq-title" class="h2 center" data-i18n="cam.lp.028">よくある質問</h2>
   <div class="faq-list">
    <details open><summary><span data-i18n="cam.lp.029">ログインや登録は必要ですか？</span><span aria-hidden="true">＋</span></summary><p data-i18n="cam.lp.031">今日のCheckは登録前に体験できます。記録を残して続けるときはLINEまたはGoogleでログインし、対象・同意・招待などの利用条件をアプリで確認してください。Camelliaは18〜45歳の女性に向けたサービスです。</p></details>
-   <details><summary><span data-i18n="cam.v2.faq.place.q">Placeのお店は予約できますか？</span><span aria-hidden="true">＋</span></summary><p data-i18n="cam.v2.faq.place.a">いまのPlaceは掲載イメージのデモです。実在店舗の掲載・予約はまだ始まっていません。</p></details>
+   <details><summary><span data-i18n="cam.v2.faq.place.q">Placeのお店は予約できますか？</span><span aria-hidden="true">＋</span></summary><p data-i18n="cam.v2.faq.place.a">公開している場所の紹介から、公式サイトなどの外部情報を確認できます。Camellia内で予約を受け付けるものではありません。cafe studio みや美の正式掲載は、写真の利用許可と掲載内容等の確認後に公開予定です。</p></details>
    <details><summary><span data-i18n="cam.v2.faq.plus.q">Camellia Plusは申し込めますか？</span><span aria-hidden="true">＋</span></summary><p data-i18n="cam.v2.faq.plus.a">Camellia Plusは月額500円で提供準備中です。いまは申し込み・支払いはできません。Freeの機能はそのまま使えます。</p></details>
    <details><summary><span data-i18n="cam.v2.faq.share.q">パートナー共有で、相手に何が届きますか？</span><span aria-hidden="true">＋</span></summary><p data-i18n="cam.v2.faq.share.a">いまはプレビューのみで、実際には送られません。Checkや会話の内容が自動で共有されることはなく、伝えるのはあなたが選んだものだけです。</p></details>
    <details><summary><span data-i18n="cam.lp.034">体調の相談に使えますか？</span><span aria-hidden="true">＋</span></summary><p data-i18n="cam.lp.035">Camelliaは日々の過ごし方を考えるためのアプリで、医療の診断や治療は行いません。気になる症状があるときは、医療機関にご相談ください。</p></details>
