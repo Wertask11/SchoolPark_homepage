@@ -37,3 +37,5 @@ index.html、business.htmlの入口を維持。旧版の言語切替、動画、
 ## 検証と公開
 
 ローカルで `python3 -m http.server 8080`、回帰テストは `node --test tests/*.test.cjs`。スクリーンショットは390px・1440pxを代表例とする。VercelではPRのPreviewを使用。公開承認まではmainにマージしない。
+
+ローカルの実ブラウザ確認は `python3 docs/real-world/check_browser.py --port 8080 --output /tmp/schoolpark-review`。開発用にPython版PlaywrightとChromiumを使用する。全23ページを7画面幅で開き、画像・内部リンク・見出し・横幅・コンソールエラーを検査する。スクリーンショットは指定先に保存する。
