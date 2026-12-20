@@ -8,6 +8,9 @@
   var replace = function (t) { if (location.hash === '#/' + t) dispatchEvent(new HashChangeEvent('hashchange')); else location.replace('#/' + t); };
   SP.walkReplace = replace;
   var log = function (s) { console.log('WALK ' + s); };
+  /* City の上のボタン（hud/city-hud.js）が読み込めなかったときも、画面の流れは止めない（2026-12-20） */
+  var NOHUD = { use: function () { }, start: function () { }, stop: function () { }, take: function () { return {}; } }, warned = false;
+  function hud() { if (window.SPCityHud) return window.SPCityHud; if (!warned) { warned = true; console.warn('WALK hud/city-hud.js が読み込まれていません。City の上のボタンは出ませんが、画面の流れは続けます。index.html の <script src="hud/city-hud.js"> とファイルの場所を確認してください。'); } return NOHUD; }
 
   /* ---- はじめから・つづきから ---- */
   SPStartSelect.config({
@@ -27,10 +30,10 @@
   function loadCity() {
     if (C.frame) return;
     C.t = Date.now(); var f = C.frame = document.createElement('iframe'); f.id = 'cityFrame'; f.title = 'SchoolParkCity'; f.allow = 'fullscreen'; f.src = 'city.html'; B.insertBefore(f, B.firstChild); log('city load');
-    window.SPCityHud.start(f, ME);
+    hud().start(f, ME);
   }
   var ME = { id: function () { return SP.data.user.id; }, note: '見本です。変えた内容は、この端末だけに残ります。', load: function () { try { var v = JSON.parse(localStorage.getItem('sp_walk_me')); if (v) return v; } catch (e) { } return { name: SP.pp.name || SP.data.user.name }; }, save: function (v) { localStorage.setItem('sp_walk_me', JSON.stringify(v)); }, logout: function () { dropCity(); SP.ppReset(); booked = false; replace('01/' + sky()); } };
-  function dropCity() { if (C.frame) { window.SPCityHud.stop(); C.frame.remove(); } C = { frame: null, seq: 0, rx: 0, entered: false, open: null, prog: 0, t: 0 }; }
+  function dropCity() { if (C.frame) { hud().stop(); C.frame.remove(); } C = { frame: null, seq: 0, rx: 0, entered: false, open: null, prog: 0, t: 0 }; }
   addEventListener('message', function (e) {
     if (!C.frame || e.source !== C.frame.contentWindow || e.origin !== location.origin) return;
     var m = e.data; if (!m || m.v !== 1 || !(m.seq > C.rx)) return; C.rx = m.seq; log('rx ' + m.op + (m.target ? ' ' + m.target : ''));
@@ -38,7 +41,7 @@
       send({ op: 'session', requestId: m.requestId, state: 'entered', roles: [], expiresInSec: 3600, firstVisit: fresh });
       if (!C.entered) { C.entered = true; log('entered'); setTimeout(function () { if (cur().id === '12') replace('14'); }, 700); }
     } else if (m.op === 'open') {
-      C.open = m.requestId; var v = window.SPCityHud.take(); SP.book.from = '14/idle'; SP.book.then = m.target === 'passport' ? v.act : ''; SP.goto(v.who && m.target === 'passport' ? '36/' + v.who : '35/p' + ({ wallet: 4, pay: 5 }[m.target] || v.page));   // 既存と同じ本のパスポートを、そのまま開く
+      C.open = m.requestId; var v = hud().take(); SP.book.from = '14/idle'; SP.book.then = m.target === 'passport' ? v.act : ''; SP.goto(v.who && m.target === 'passport' ? '36/' + v.who : '35/p' + ({ wallet: 4, pay: 5 }[m.target] || v.page));   // 既存と同じ本のパスポートを、そのまま開く
       setTimeout(function () { if (C.open === m.requestId) send({ op: 'opened', requestId: m.requestId }); }, 60);
     } else if (m.op === 'error') C.open = null;
     else if (m.op === 'tutorial') send({ op: 'tutorialAck', requestId: m.requestId, saved: true });
@@ -108,7 +111,7 @@
   }
   var L;
   document.addEventListener('DOMContentLoaded', function () {
-    app = document.getElementById('app'); window.SPCityHud.use(ME);
+    app = document.getElementById('app'); hud().use(ME);
     var b = document.createElement('button'); b.id = 'wBtn'; b.type = 'button'; b.textContent = '画面一覧'; b.setAttribute('aria-label', '確認用の画面一覧を開く'); b.onclick = list; B.appendChild(b);
     L = document.createElement('div'); L.id = 'wList'; L.innerHTML = '<div class="in"></div>'; B.appendChild(L);
     L.addEventListener('click', function (e) {
