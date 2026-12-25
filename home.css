@@ -21,8 +21,10 @@ h2{font-size:clamp(27px,2.45vw,39px)}h3{font-size:21px}.block .kicker,.introText
 @media(min-width:721px) and (max-width:970px){.hero h1{font-size:4.35vw}.hero .btn{font-size:13px;padding:9px}}
 @media(max-width:720px){.hero h1{font-size:min(8.8vw,46px)}.hero img{width:100%}.hero .intro{padding:18px 0 0}.hero .btn{font-size:clamp(12px,3.6vw,15px)}.cards,.cards.focus{grid-template-columns:1fr}.cover,.focus .cover{height:54vw;max-height:300px}.lesson{padding:18px}.brand{gap:5px}.item{gap:6px}header .btn{font-size:13px;padding:8px 10px}.foot div{gap:10px 16px}}
 @media(max-width:365px){header .btn{display:none}}
-@media print{header,footer,.band,.banner,.crumb,.pills,.intro,main>:not(#materials),#materials>p,#materials>h2,.lesson button{display:none!important}.lesson{padding:0}.lesson div{height:40mm}}
+@media print{header,footer,.band,.crumb,.pills,.floatLink,.options,main:has(>#materials)>:not(#materials),#materials>p,#materials>h2,.lesson button{display:none!important}.lesson{padding:0}.lesson div{height:40mm}}
 @media(min-width:721px){.hero img{mask-image:linear-gradient(90deg,transparent 6%,#000 24%)}.hero h1{font-size:min(4.1vw,63px)}}
 @media(min-width:1550px){.hero img{width:calc(50% + 76px);object-position:center 60%}}
 @media(max-width:720px){.hero img{margin-top:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+@media print{body:not(.landing){padding:0}main:not(:has(>#materials)) .intro{display:block}main:not(:has(>#materials)) .intro img,.draft,.panorama img{display:none}.panorama{height:auto!important;min-height:0!important;max-height:none!important}.panorama h1,.manifest{position:static!important;display:block!important}.panorama h1 span{writing-mode:horizontal-tb!important;display:block;color:#153d35!important}.panorama em{color:inherit!important}}
