@@ -1,11 +1,12 @@
 (()=>{
 const form=document.querySelector('.draft'), {topic,who,email,message}=form.elements, status=form.querySelector('[role=status]'),btn=form.querySelector('button'),box=document.querySelector('#confirm'),[edit,send]=box.querySelectorAll('button')
 const preview=location.hostname!=='school-park-homepage.vercel.app'
-const labels=[...document.querySelectorAll('.contact-list a')].map(a=>a.textContent.trim()).concat(['探究の窓口','探究の提供とWIL','Emu','Camellia'])
+const labels=[...document.querySelectorAll('.contact-list a')].map(a=>a.textContent.trim()).concat(['探究の窓口（仮称）','Emu Inquiry OS（探究の提供・WIL）','Emu for SchoolPark','Camellia'])
 labels.forEach(l=>topic.add(new Option(l,l)))
 function prefill(){
  let key=new URLSearchParams(location.search).get('service')
  try{key=decodeURIComponent(location.hash.slice(1))||key}catch{}
+ key=new Map([['Emu','Emu for SchoolPark'],['探究の窓口','探究の窓口（仮称）'],['探究の提供とWIL','Emu Inquiry OS（探究の提供・WIL）']]).get(key)||key
  if(labels.includes(key)){topic.value=key;requestAnimationFrame(()=>form.scrollIntoView())}
 }
 addEventListener('load',prefill);addEventListener('hashchange',prefill)
