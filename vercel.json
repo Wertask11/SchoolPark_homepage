@@ -39,12 +39,56 @@
       "source": "/SchoolPark_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8/index.html",
       "destination": "/schoolpark.html",
       "statusCode": 301
+    },
+    {
+      "source": "/business.html",
+      "destination": "/index.html#business",
+      "statusCode": 307
+    },
+    {
+      "source": "/services.html",
+      "destination": "/index.html#business",
+      "statusCode": 307
+    },
+    {
+      "source": "/business-materials.html",
+      "destination": "/business-project.html#materials",
+      "statusCode": 307
+    },
+    {
+      "source": "/business-meetup.html",
+      "destination": "/partnership.html",
+      "statusCode": 307
+    },
+    {
+      "source": "/business-adventure.html",
+      "destination": "/index.html#find",
+      "statusCode": 307
     }
   ],
   "rewrites": [
     {
       "source": "/api/billing/features",
       "destination": "https://emu-realtime.onrender.com/api/billing/features"
+    },
+    {
+      "source": "/api/contact",
+      "destination": "https://emu-realtime.onrender.com/api/contact"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
     }
   ]
 }
