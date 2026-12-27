@@ -5,7 +5,7 @@ registerChesI18n({
       "splp.doc.title": "SchoolPark｜経験から学び、挑戦を実績に残す場所",
       "splp.001": "学ぶだけで終わらない。<br>挑戦した経験が、<br><span style=\"color:#d0e2be\">自分の実績になる。</span>",
       "splp.002": "SchoolParkは、Emuで人の経験から学び、Guildで仲間と話し合い、Questで実際に挑戦する場所です。取り組んだことは、あなたのPassportと星空に記録されていきます。",
-      "splp.003": "Emu for SchoolParkをはじめる",
+      "splp.003": "Emu forSをはじめる",
       "splp.004": "まずEmuを読んでみる",
       "splp.005": "LINE・Google・メール・ウォレットでログインできます。SchoolParkとEmuは同じアカウントで使えます。",
       "splp.006": "SchoolParkのホーム画面（実画面・個人名はマスキング）",

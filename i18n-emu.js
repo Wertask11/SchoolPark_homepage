@@ -388,12 +388,12 @@ registerChesI18n({
 /* 2026-10 LPリニューアルで足したキー（既存のキーは変えていない）。未翻訳の言語は日本語を出す。 */
 registerChesI18n({
   ja: {
-      "emu.lp.doc.title": "Emu｜誰かの経験が、あなたの次の一歩になる — by SchoolPark",
+      "emu.lp.doc.title": "Emu forS｜経験を読み、試し、知恵を届ける — SchoolPark",
       "emu.lp.001": "誰かの経験が、<br>あなたの次の一歩になる。",
-      "emu.lp.002": "Emuは、実際にやってみた人の経験・失敗・工夫を読める場所です。読むだけでなく、自分の経験を書いて、誰かの役に立てることもできます。",
+      "emu.lp.002": "Emu forSで、誰かが試して分かったことを読んでみよう。気になる問いを仲間と追いかけ、自分の発見を知恵カードに残せます。",
       "emu.lp.003": "Emuを読んでみる",
       "emu.lp.004": "SchoolParkとの関係",
-      "emu.lp.005": "EmuはSchoolParkの中にある場所です。SchoolParkと同じアカウント・同じPassportで使えます。",
+      "emu.lp.005": "Emu forSはSchoolParkのオンラインの活動拠点です。知識を読む・探す・試すところから、完走の記録までをつなぎます。",
       "emu.lp.006": "Emu「知識を読む」画面（実画面・個人名はマスキング）",
       "emu.lp.007": "答えではなく、<br>「やってみた経緯」が読める。",
       "emu.lp.008": "調べて分かること",
@@ -408,10 +408,10 @@ registerChesI18n({
       "emu.lp.017": "おすすめ・新着・今月のテーマから、経験から生まれた知識を読めます。",
       "emu.lp.018": "探す",
       "emu.lp.019": "まだ答えがない困りごとについて、経験のある人へ知識を募集できます。届いた回答を読み、役立った知識を採用できます。",
-      "emu.lp.020": "一日シェア",
-      "emu.lp.021": "「今日は、どんな一日にする？」。時間を決めて意識したことを残すと、あなたの普通の一日が誰かの学びになります。",
-      "emu.lp.022": "議論",
-      "emu.lp.023": "正しさを競わず、体験を持ち寄って考えを深める場所。今日の問いに参加したり、自分で議題を立てたりできます。",
+      "emu.lp.020": "試す",
+      "emu.lp.021": "ギルドで仲間と問いを持ち寄り、クエストを選びます。何を試して、どうなったのかを報告しましょう。",
+      "emu.lp.022": "完走を残す",
+      "emu.lp.023": "運営が確認したクエストの完走をPassportで振り返れます。選んだ1件だけを証明ページで共有できます。",
       "emu.lp.024": "書いた経験は、<br>夜空の星になる。",
       "emu.lp.025": "知識を届ける",
       "emu.lp.026": "うまくいったことも、いかなかったことも。",
@@ -422,7 +422,7 @@ registerChesI18n({
       "emu.lp.031": "EMUERが付与される",
       "emu.lp.032": "所定の活動・条件で付与され、公式ショップの対象商品との交換に使えます。交換にはlight以上などの利用条件があります。",
       "emu.lp.033": "読んで学んだことを、<br>SchoolParkで試す。",
-      "emu.lp.034": "EmuとSchoolParkは、同じアプリの中の二つの場所です。Emuで得た知識をもとに、SchoolParkのGuildで話し合い、Questで実際に挑戦できます。知識の画面にある「議題にする」から、そのままGuildの議題にもできます。アカウントもPassportも共通です。",
+      "emu.lp.034": "例えば、誰かの店づくりの失敗談を読んだら、自分のまちでも確かめてみる。試して分かったことや残った問いを、知恵ライブラリで次の人に渡せます。",
       "emu.lp.035": "SchoolParkについて →",
       "emu.lp.036": "学ぶ・共有する",
       "emu.lp.037": "挑戦する・残す",
@@ -430,9 +430,9 @@ registerChesI18n({
       "emu.lp.039": "freeは0円。lightは月500円、plusは月3,000円、proは月10,000円（税込）。下の利用枠はEmuの公開APIから取得します。契約前にアプリで最新の条件をご確認ください。",
       "emu.lp.040": "プランと公式パスの条件を見る",
       "emu.lp.041": "よくある質問",
-      "emu.lp.042": "EmuとSchoolParkは何が違いますか？",
+      "emu.lp.042": "Emu forSとSchoolParkの関係は？",
       "emu.lp.043": "＋",
-      "emu.lp.044": "Emuは知識を読み・書き・議論する場所、SchoolParkはGuildやQuestで挑戦し、記録を残す場所です。同じアプリ・同じアカウントで使えます。",
+      "emu.lp.044": "Emu forSはSchoolParkのオンラインサービスです。人の経験から学び、クエストで試し、記録を残せます。",
       "emu.lp.045": "専門家でなくても書いていいですか？",
       "emu.lp.046": "はい。Emuが大切にしているのは、肩書きよりも「実際にやってみた経験」です。",
       "emu.lp.047": "EMUERは換金できますか？",
@@ -452,7 +452,7 @@ registerChesI18n({
     "plans.loading": "最新の利用枠を読み込んでいます…",
     "plans.pass": "既存公式パスは、確認済み保有条件を満たす間のplus相当の対象機能です。proの対話は含みません。販売時の条件と最初の5人への個別の約束は維持します。",
     "plans.limited": "7日lightギフトや初投稿キャンペーンは、月額プランとは別の施策です。対象・期間・付与条件をアプリで確認してください。月額契約は自動更新です。",
-    "plans.guide": "Emu for SchoolParkの料金・利用範囲"
+    "plans.guide": "Emu forSの料金・利用範囲"
   },
   "en": {
     "emu.lp.038": "Start free. Choose the features you need.",
@@ -463,7 +463,7 @@ registerChesI18n({
     "plans.loading": "Loading current limits…",
     "plans.pass": "Existing official passes provide eligible plus-equivalent features while verified ownership conditions are met. Pro dialogue is not included. Original purchase terms and individual promises to the first five holders are preserved.",
     "plans.limited": "The seven-day light gift and first-post campaign are separate from regular subscriptions. Check eligibility, dates and award conditions in the app. Monthly subscriptions renew automatically.",
-    "plans.guide": "Emu for SchoolPark plans and access"
+    "plans.guide": "Emu forS plans and access"
   },
   "zh": {
     "emu.lp.038": "从免费开始，选择所需的使用方式",
@@ -474,7 +474,7 @@ registerChesI18n({
     "plans.loading": "正在读取最新使用额度…",
     "plans.pass": "现有官方通行证在满足已确认的持有条件期间可使用相当于plus的指定功能，不含pro对话。维持原销售条件及对最初五位持有人的个别承诺。",
     "plans.limited": "7天light赠礼和首次投稿活动独立于常规订阅。适用对象、期间及发放条件请在应用内确认。月度订阅自动续订。",
-    "plans.guide": "Emu for SchoolPark收费方案及使用范围"
+    "plans.guide": "Emu forS收费方案及使用范围"
   },
   "ko": {
     "emu.lp.038": "무료부터, 필요한 이용 방식으로",
@@ -485,6 +485,6 @@ registerChesI18n({
     "plans.loading": "최신 이용 한도를 불러오는 중…",
     "plans.pass": "기존 공식 패스는 확인된 보유 조건을 충족하는 동안 plus 상당의 대상 기능을 제공합니다. pro 대화는 포함되지 않습니다. 판매 당시 조건과 최초 다섯 분에 대한 개별 약속은 유지됩니다.",
     "plans.limited": "7일 light 선물과 첫 게시 캠페인은 정기 플랜과 별도입니다. 대상·기간·지급 조건은 앱에서 확인해 주세요. 월 정기 계약은 자동 갱신됩니다.",
-    "plans.guide": "Emu for SchoolPark 요금·이용 범위"
+    "plans.guide": "Emu forS 요금·이용 범위"
   }
 });
