@@ -451,7 +451,7 @@ registerChesI18n({
     "emu.lp.019": "まだ答えがない困りごとについて、経験のある人へ知識を募集できます。届いた回答を読み、役立った知識を採用できます。",
     "plans.loading": "最新の利用枠を読み込んでいます…",
     "plans.pass": "3Dの街は、最初から公式パスが必要です。これまでのEmuの機能は、2027年1月12日まで公式パスがなくても使えます。1月13日0時からは公式パスが必要です。",
-    "plans.limited": "SchoolParkパスポート、証明の受け取りと共有、Emu Inquiry OS（探究3件まで）は、公式パスがなくても無料で使えます。月額プランの新しい申し込みは受け付けていません。",
+    "plans.limited": "SchoolParkパスポート、証明の受け取りと共有、Emu Inquiry OS（探究3件まで）は、公式パスがなくても無料で使えます。月額プランの新しい申し込みは、2027年1月1日14時12分で終わりです。",
     "plans.guide": "Emu forSの料金・公式パス"
   },
   "en": {
@@ -462,7 +462,7 @@ registerChesI18n({
     "emu.lp.019": "Ask people with experience about a question you have, read their answers and select the knowledge that helped.",
     "plans.loading": "Loading current limits…",
     "plans.pass": "The 3D city needs an official pass from the start. The existing Emu features can be used without a pass until January 12, 2027. From 0:00 on January 13 (Japan time), a pass is required.",
-    "plans.limited": "The SchoolPark Passport, receiving and sharing proofs, and Emu Inquiry OS (up to three inquiries) are free without a pass. New monthly subscriptions are not being accepted.",
+    "plans.limited": "The SchoolPark Passport, receiving and sharing proofs, and Emu Inquiry OS (up to three inquiries) are free without a pass. New monthly subscriptions end at 14:12 on January 1, 2027 (Japan time).",
     "plans.guide": "Emu forS price and official pass"
   },
   "zh": {
@@ -473,7 +473,7 @@ registerChesI18n({
     "emu.lp.019": "向有经验的人征集知识，阅读回答并采纳有帮助的内容。",
     "plans.loading": "正在读取最新使用额度…",
     "plans.pass": "3D城市从一开始就需要官方通行证。原有的Emu功能在2027年1月12日之前无需通行证即可使用，从1月13日0时（日本时间）起需要通行证。",
-    "plans.limited": "SchoolPark护照、证明的领取与分享、Emu Inquiry OS（最多3个探究）无需通行证即可免费使用。目前不接受新的月度订阅。",
+    "plans.limited": "SchoolPark护照、证明的领取与分享、Emu Inquiry OS（最多3个探究）无需通行证即可免费使用。新的月度订阅于2027年1月1日14时12分（日本时间）截止。",
     "plans.guide": "Emu forS的费用与官方通行证"
   },
   "ko": {
@@ -484,7 +484,7 @@ registerChesI18n({
     "emu.lp.019": "경험이 있는 사람에게 지식을 요청하고 답변을 읽어 도움이 된 지식을 채택할 수 있습니다.",
     "plans.loading": "최신 이용 한도를 불러오는 중…",
     "plans.pass": "3D 도시는 처음부터 공식 패스가 필요합니다. 기존 Emu 기능은 2027년 1월 12일까지 공식 패스 없이 이용할 수 있으며, 1월 13일 0시(일본 시간)부터는 공식 패스가 필요합니다.",
-    "plans.limited": "SchoolPark 패스포트, 증명 받기와 공유, Emu Inquiry OS(탐구 3건까지)는 공식 패스 없이 무료로 이용할 수 있습니다. 월정액 신규 신청은 받지 않습니다.",
+    "plans.limited": "SchoolPark 패스포트, 증명 받기와 공유, Emu Inquiry OS(탐구 3건까지)는 공식 패스 없이 무료로 이용할 수 있습니다. 월정액 신규 신청은 2027년 1월 1일 14시 12분(일본 시간)에 종료됩니다.",
     "plans.guide": "Emu forS 요금·공식 패스"
   }
 });
