@@ -74,6 +74,14 @@
     {
       "source": "/api/contact",
       "destination": "https://emu-realtime.onrender.com/api/contact"
+    },
+    {
+      "source": "/api/site-news",
+      "destination": "https://emu-realtime.onrender.com/api/site-news"
+    },
+    {
+      "source": "/news/:id",
+      "destination": "https://emu-realtime.onrender.com/site-news/:id"
     }
   ],
   "headers": [
@@ -87,6 +95,24 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/api/site-news",
+      "headers": [
+        {
+          "key": "x-vercel-enable-rewrite-caching",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "source": "/news/:id",
+      "headers": [
+        {
+          "key": "x-vercel-enable-rewrite-caching",
+          "value": "1"
         }
       ]
     }
